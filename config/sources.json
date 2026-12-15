@@ -1,0 +1,115 @@
+{
+  "instructions": "Replace null URLs only after verifying the official dataset page. Do not invent endpoints.",
+  "sources": [
+    {
+      "dataset": "Wages",
+      "priority": 1,
+      "organization": "CAPMAS / National Council for Wages",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Labor_Force",
+      "priority": 1,
+      "organization": "CAPMAS",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Inflation_CPI",
+      "priority": 1,
+      "organization": "CAPMAS / Central Bank of Egypt",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Poverty",
+      "priority": 2,
+      "organization": "CAPMAS - HIECS",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Migration",
+      "priority": 2,
+      "organization": "CAPMAS / relevant official ministries",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Remittances",
+      "priority": 2,
+      "organization": "Central Bank of Egypt",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Interest_Rates",
+      "priority": 2,
+      "organization": "Central Bank of Egypt",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Exchange_Rates",
+      "priority": 2,
+      "organization": "Central Bank of Egypt",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Commodity_Prices",
+      "priority": 3,
+      "organization": "WFP / CAPMAS",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Informal_Sector",
+      "priority": 3,
+      "organization": "Egypt Labour Market Panel Survey / ERF",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    },
+    {
+      "dataset": "Population",
+      "priority": 3,
+      "organization": "CAPMAS",
+      "url": null,
+      "format": null,
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "not_verified"
+    }
+  ]
+}

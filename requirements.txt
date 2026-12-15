@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+openpyxl>=3.1
+python-dotenv>=1.0
+SQLAlchemy>=2.0
+pyodbc>=5.1
+beautifulsoup4>=4.12
+lxml>=5.2
+pdfplumber>=0.11
+tenacity>=8.2
